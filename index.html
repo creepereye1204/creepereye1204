@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>이력서</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Pretendard', -apple-system, sans-serif; line-height: 1.6; color: #1f2937; background: #fff; padding: 40px; }
+        .container { max-width: 750px; margin: 0 auto; }
+        
+        header { border-bottom: 2px solid #111; padding-bottom: 15px; margin-bottom: 30px; }
+        h1 { font-size: 26px; color: #000; margin-bottom: 8px; }
+        .info { font-size: 13px; color: #666; font-weight: 500; }
+        .info a { color: #1a56db; text-decoration: none; }
+        
+        .intro-box { background: #f9fafb; padding: 15px; border-left: 4px solid #111; margin-bottom: 35px; font-size: 14.5px; font-weight: 500; }
+
+        section { margin-bottom: 35px; }
+        h2 { font-size: 16px; font-weight: 800; border-bottom: 1px solid #eee; padding-bottom: 5px; margin-bottom: 15px; color: #000; text-transform: uppercase; }
+
+        .item { margin-bottom: 25px; }
+        .item-header { display: flex; justify-content: space-between; font-weight: bold; font-size: 15.5px; color: #000; margin-bottom: 4px; }
+        .item-date { font-size: 12.5px; color: #888; font-weight: normal; font-family: monospace; }
+        .stack { font-size: 13px; color: #2563eb; font-weight: 600; margin-bottom: 10px; }
+
+        ul { list-style: none; }
+        li { position: relative; padding-left: 15px; font-size: 14px; margin-bottom: 6px; color: #374151; }
+        li::before { content: "-"; position: absolute; left: 0; color: #333; }
+        
+        .stat { color: #e11d48; font-weight: 700; background: #fff1f2; padding: 0 2px; }
+
+        @media print {
+            body { padding: 0; }
+            .container { width: 100%; max-width: 100%; }
+            @page { size: A4; margin: 1.5cm; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <header>
+        <h1>최지웅</h1>
+        <div class="info">
+            iostream1204@gmail.com | 010-4943-6592 | <a href="https://github.com" target="_blank">GitHub</a>
+        </div>
+    </header>
+
+    <div class="intro-box">
+        CERT 보안 관제 현장에서 다져진 방어적 설계 습관을 바탕으로 결함 없는 백엔드 시스템을 구축합니다. <br>
+        AI 도구를 활용한 코드 검증 및 자동화로 개발 생산성을 극대화하며, 수치 기반의 트러블슈팅을 지향합니다.
+    </div>
+
+    <section>
+        <h2>Technical Skills</h2>
+        <li style="list-style:none; padding-left:0; font-size:14px;">
+            <b>Backend:</b> Java 17, Spring Boot, JPA, FastAPI | <b>Infra:</b> Redis, PostgreSQL, Docker, k6, GitHub Actions
+        </li>
+    </section>
+
+    <section>
+        <h2>Projects</h2>
+        <div class="item">
+            <div class="item-header">커머스 플랫폼: 대용량 트래픽 최적화 <span class="item-date">2025.11 ~ 2026.03</span></div>
+            <p class="stack">Java, Spring Boot, JPA, Redis, CQRS, k6</p>
+            <ul>
+                <li><b>생산성 최적화:</b> AI를 활용한 코드 보안 취약점 검증 및 테스트 코드 자동 생성으로 개발 공수 약 30% 절감</li>
+                <li>CQRS 패턴 도입으로 조회 모델을 분리하여 응답 속도 <span class="stat">19.4% 개선</span> (154ms → <span class="stat">124ms</span>)</li>
+                <li>Redis 분산 세션 관리 및 Redisson 분산 락 적용으로 고부하 상황 내 Race Condition 해결 (에러율 <span class="stat">0%</span>)</li>
+                <li>k6 부하 테스트 시나리오 설계로 최대 처리량 <span class="stat">6,852 RPS</span> 확보 및 병목 지점 개선</li>
+            </ul>
+        </div>
+
+        <div class="item">
+            <div class="item-header">일정 시각화 서비스: 인프라 표준화 (팀장) <span class="item-date">2025.09 ~ 2026.01</span></div>
+            <p class="stack">FastAPI, MongoDB, Docker, GitHub Actions</p>
+            <ul>
+                <li><b>자동화 구축:</b> AI 기반 배포 스크립트 작성 및 CI/CD 파이프라인 최적화로 배포 안정성 확보</li>
+                <li>Docker 컨테이너화로 팀 내 개발 환경 불일치 완전 해소 (환경 셋업 시간 3시간 → <span class="stat">10분</span>)</li>
+                <li>Git reflog 기반 복구 프로세스 수행으로 장애 사고로 소실된 코드 약 1,200라인 전원 복구</li>
+            </ul>
+        </div>
+    </section>
+
+    <section>
+        <h2>Experience & Education</h2>
+        <div class="item">
+            <div class="item-header">진해 CERT (침해사고대응팀) <span class="item-date">2021.02 ~ 2022.10</span></div>
+            <ul>
+                <li>네트워크 트래픽 관제 및 보안 정책(NAC) 운영으로 서비스 가용성 <span class="stat">99.9%</span> 유지</li>
+                <li>대규모 보안 로그 분석을 통한 이상 징후 탐지 및 인프라 보안 강화</li>
+            </ul>
+        </div>
+        <div class="item">
+            <div class="item-header">삼육대학교 인공지능융합학과 <span class="item-date">2024.02 ~ 2026.02</span></div>
+            <ul>
+                <li>졸업 학점 4.02 / 4.5 | 한국정보처리학회 학술대회 은상 수상 | 정보처리기사 보유</li>
+            </ul>
+        </div>
+    </section>
+</div>
+</body>
+</html>
