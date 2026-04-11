@@ -14,7 +14,8 @@
 ![creepereye1204's GitHub stats](https://github-readme-stats.vercel.app/api?username=creepereye1204&show_icons=true&theme=radical)
 
 ## 🥇 Baekjoon Tier
-[![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=creepereye)](https://solved.ac/creepereye/)
+[![Solved.ac
+프로필](http://mazassumnida.wtf/api/generate_badge?boj=creepereye)](https://solved.ac/creepereye)
 
 
 ## 📫 How to reach me
