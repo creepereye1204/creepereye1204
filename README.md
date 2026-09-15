@@ -4,10 +4,9 @@
 - 리눅스 기반 환경에서 서버 성능 최적화(네트워크/파일 I/O/런타임/컨테이너 튜닝)에 깊은 관심이 있습니다.
 
 ## 🛠 Tech Stack
-- Language: Python, Java, Javascript, C#
+- Language: Python, Java, Javascript
 - Framework: Spring, Fast API, React
-- Database: MongoDB, PostgreSQL, MySQL
-- Monitoring: Granfana, Promethuse
+- Database: MongoDB, MySQL
 - Tools: Docker/DockerSwarm
 
 ## 📊 GitHub Stats
