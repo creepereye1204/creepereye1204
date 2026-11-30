@@ -35,18 +35,9 @@
 
 - 한포진 vs 무좀 이미지 감별 + XAI shortcut 검증 (진행 중)
 
-
-## 📊 GitHub Stats
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=creepereye1204&theme=radical)](https://git.io/streak-stats)
-
-
-
 ## 🥇 Baekjoon Tier
 [![Solved.ac
 프로필](http://mazassumnida.wtf/api/generate_badge?boj=creepereye)](https://solved.ac/creepereye)
 
-
-## 📫 How to reach me
-- Email: iostream1204@gmail.com
 
 
