@@ -9,6 +9,12 @@
 - Database: PostgreSQL, MongoDB, Redis
 - Tools: Docker, GitHub Actions, k6
 
+## 💼 Experience
+- 백엔드 개발자 (2026.05 ~ )
+  - 보험사 선심사 시스템 가입 제안 모듈 개발
+  - 데이터 모델링, 청약 제안서 생성 API 담당
+  - 사내 AX 시스템 설계 및 개발
+
 ## 🏆 Awards
 - 2026.12 서울관광 프롬프톤(서울관광재단) 입상 (461팀중 12등)
 - 2026.11 예비전력분야 혁신 아이디어 공모전 육군 동원참모부장상
