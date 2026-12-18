@@ -10,8 +10,11 @@
 - Tools: Docker, GitHub Actions, k6
 
 ## 💼 Experience
-- Web Os Orbit 오픈소스 core 기여자 (2026.12 ~ )
-- 채널계 백엔드 개발자 (2026.05 ~ )
+- OrbitOS 오픈소스 Core Contributor (2026.12 ~ 현재)
+  - 웹 기반 데스크톱 OS (Next.js, React, MongoDB, Socket.IO)
+  - Notes 앱 파일 저장 버그 발견·수정 및 회귀 테스트 추가 (#257)
+    
+- 채널계 백엔드 개발자 (2026.05 ~ 현재)
   - 보험사 선심사 시스템 가입 제안 모듈 개발
   - 데이터 모델링, 청약 제안서 생성 API 담당
   - 사내 AX 시스템 설계 및 개발
