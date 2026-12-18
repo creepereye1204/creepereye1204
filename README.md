@@ -1,8 +1,7 @@
 ## 👋 About Me
 보험사 채널계 / 백엔드 개발자
 
-Interests: `AX`, `Explainable AI`, `Model Serving & Operation`<br/>
-Technical stack: `Spring Boot, FastAPI, React`
+Interests: `Web`, `AX`, `Model Serving & Operation`<br/>
 
 ## 💼 Experience
 - [OrbitOS](https://github.com/codehubbers/OrbitOS) 오픈소스 Core Contributor (2026.12 ~ 현재)
@@ -14,6 +13,13 @@ Technical stack: `Spring Boot, FastAPI, React`
   - 데이터 모델링, 청약 제안서 생성 API 담당
   - 사내 AX 시스템 설계 및 개발
     
+- [SW중심대학 창업동아리](https://www.syu.ac.kr/swuniv/?p=8637) 베드락 회장 (2025.09 ~ 2026.02)
+  - 웹 서비스 기획·개발 리딩 및 팀 프로젝트 총괄
+
+- [삼육대학교 인공지능 연구실](https://www.syu.ac.kr/?p=74087) 연구원 (2024.06 ~ 2025.06) · 김종완 교수
+  - 여러 연구실이 같이 쓰는 학과 GPU 서버의 학습 환경 구축·운영·장애 해결
+  - 보건학과·상담심리학과와 융합 연구: 선행연구 조사, 전처리, 변수 구성, 모델 학습, 지표 비교를 파이썬으로 직접 구현 ([당뇨병 예측](https://doi.org/10.37675/jat.2025.00710), [도박중독 예측](https://koreascience.kr/article/CFKO202433161957876.pdf))
+
 ## 🏆 Awards
 - 2026.12 [서울관광 프롬프톤 (서울관광재단) 수상](https://www.seoulcity.co.kr/news/articleView.html?idxno=553204)
 - 2026.11 [예비전력분야 혁신 아이디어 공모전 육군 동원참모부장상](https://www.yebigun1.mil.kr/dmobis/cop/bbs/selectBoardArticle.do#LINK)
@@ -27,16 +33,10 @@ Technical stack: `Spring Boot, FastAPI, React`
 - 2025.09 정보처리기사
 - 2020.11 네트워크관리사 2급
 
-## 🔬 Research Experience
-- 삼육대학교 인공지능 연구실 연구원 (2024.06 ~ 2025.06)
-  - 여러 연구실이 같이 쓰는 학과 GPU 서버의 학습 환경 구축·운영·장애 해결
-  - 보건학과·상담심리학과와 융합 연구: 선행연구 조사, 전처리, 변수 구성, 모델 학습, 지표 비교를 파이썬으로 직접 구현 (당뇨병 예측, 도박중독 예측)
-
 ## 📄 Papers
 - 한포진 vs 무좀 이미지 감별 + XAI shortcut 검증 (진행 중)
-- 딥러닝 기반 당뇨병 예측 (KCI 등재, 제2저자, 2025)
+- 딥러닝 기반 당뇨병 예측 (KCI 등재, 2025)
   - 국민건강영양조사(KNHANES) 7,380명 데이터, 변수 구성 및 ML 알고리즘 파트 담당
-  - 17종 알고리즘을 4개 지표로 비교, 상관계수로 변수 검증
   - 적정기술학회지 Vol.11 No.3 (DOI 10.37675/jat.2025.00710)
 
 ## 🎓 Activities
