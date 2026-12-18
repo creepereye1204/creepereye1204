@@ -10,21 +10,21 @@
 - Tools: Docker, GitHub Actions, k6
 
 ## 💼 Experience
-- OrbitOS 오픈소스 Core Contributor (2026.12 ~ 현재)
-  - 웹 기반 데스크톱 OS (Next.js, React, MongoDB, Socket.IO)
-  - Notes 앱 파일 저장 버그 발견·수정 및 회귀 테스트 추가 (#257)
+- [OrbitOS](https://github.com/codehubbers/OrbitOS) 오픈소스 Core Contributor (2026.12 ~ 현재)
+  - 웹 기반 데스크톱 OS (Next.js, React, MongoDB, Socket.IO) · [Live](https://orbitos.codehubbers.com)
+  - Notes 앱 파일 저장 버그 발견·수정 및 회귀 테스트 추가 ([#257](https://github.com/codehubbers/OrbitOS/issues/257), [PR #260](https://github.com/codehubbers/OrbitOS/pull/260))
     
-- 채널계 백엔드 개발자 (2026.05 ~ 현재)
-  - 보험사 선심사 시스템 가입 제안 모듈 개발
+- 보험사 채널계 백엔드 개발자 (2026.05 ~ 현재)
+  - [보험사](https://www.imlifeins.co.kr) [선심사 시스템](https://www.insweek.co.kr/news/articleView.html?idxno=72488) 가입 제안 모듈 개발
   - 데이터 모델링, 청약 제안서 생성 API 담당
   - 사내 AX 시스템 설계 및 개발
     
 ## 🏆 Awards
-- 2026.12 서울관광 프롬프톤(서울관광재단) 입상 (461팀중 12등)
+- 2026.12 [서울관광 프롬프톤](https://www.seoulcity.co.kr/news/articleView.html?idxno=553204)(서울관광재단) 수상
 - 2026.11 예비전력분야 혁신 아이디어 공모전 육군 동원참모부장상
 - 2025.12 일정 시각화 SW 저작권 등록
-- 2025.07 SW 중심대학 TOPCIT 성적 우수 장학금
-- 2024.11 KIPS 학술대회 은상
+- 2025.07 [SW 중심대학 TOPCIT 성적 우수 장학금](https://www.syu.ac.kr/swuniv/2025/07/08/2025%ed%95%99%eb%85%84%eb%8f%84-1%ed%95%99%ea%b8%b0-topcit-%ec%84%b1%ec%a0%81-%ec%9a%b0%ec%88%98-%ec%9e%a5%ed%95%99%ea%b8%88-%eb%aa%85%eb%8b%a8/)
+- 2024.11 [KIPS 학술대회 은상](https://kips.or.kr/societyAwards)
 
 ## 📜 Certifications
 - 2026.11 ADsP
