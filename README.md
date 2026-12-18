@@ -16,8 +16,8 @@ Technical stack: `Spring Boot, FastAPI, React`
     
 ## 🏆 Awards
 - 2026.12 [서울관광 프롬프톤](https://www.seoulcity.co.kr/news/articleView.html?idxno=553204)(서울관광재단) 수상
-- 2026.11 예비전력분야 혁신 아이디어 공모전 육군 동원참모부장상
-- 2025.12 일정 시각화 SW 저작권 등록
+- 2026.11 [예비전력분야 혁신 아이디어 공모전](https://www.yebigun1.mil.kr/dmobis/cop/bbs/selectBoardArticle.do#LINK) 육군 동원참모부장상
+- 2025.12 [일정 시각화 SW 저작권 등록](https://www.cros.or.kr/page.do?w2xPath=/ui/twc/mycop/reginf/regInf_dt.xml)
 - 2025.07 [SW 중심대학 TOPCIT 성적 우수 장학금](https://www.syu.ac.kr/swuniv/2025/07/08/2025%ed%95%99%eb%85%84%eb%8f%84-1%ed%95%99%ea%b8%b0-topcit-%ec%84%b1%ec%a0%81-%ec%9a%b0%ec%88%98-%ec%9e%a5%ed%95%99%ea%b8%88-%eb%aa%85%eb%8b%a8/)
 - 2024.11 [KIPS 학술대회 은상](https://kips.or.kr/societyAwards)
 
