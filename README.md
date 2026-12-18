@@ -1,13 +1,8 @@
 ## 👋 About Me
-- AI 백엔드 개발자를 꿈꾸는 최지웅입니다
-- AI를 실제 업무 시스템에 접목하는 AX(AI Transformation)에 관심이 있습니다.
-- 모델 개발과 운영을 분리하지 않고, 백엔드 관점에서 안정적으로 서비스화하는 데 집중합니다.
+보험사 채널계 / 백엔드 개발자
 
-## 🛠 Tech Stack
-- Language: Java, Python, JavaScript
-- Framework: Spring Boot, FastAPI, React
-- Database: PostgreSQL, MongoDB, Redis
-- Tools: Docker, GitHub Actions, k6
+Interests: `AX`, `Explainable AI`, `Model Serving & Operation`<br/>
+Technical stack: `Spring Boot, FastAPI, React`
 
 ## 💼 Experience
 - [OrbitOS](https://github.com/codehubbers/OrbitOS) 오픈소스 Core Contributor (2026.12 ~ 현재)
