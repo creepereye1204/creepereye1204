@@ -30,7 +30,7 @@ Interests: `Web`, `AX`, `Model Serving & Operation`<br/>
 </details>
 
 <details>
-<summary><a href="https://www.syu.ac.kr/?p=74087"><b>삼육대학교 인공지능 연구실</b></a> 연구원 · 김종완 교수 (2024.06 ~ 2025.06)</summary>
+<summary><a href="https://www.syu.ac.kr/?p=74087"><b>인공지능 연구실</b></a> 연구원 · 김종완 교수 (2024.06 ~ 2025.06)</summary>
 
 - 여러 연구실이 같이 쓰는 학과 GPU 서버의 학습 환경 구축·운영·장애 해결
 - 보건학과·상담심리학과와 융합 연구 ([당뇨병 예측](https://doi.org/10.37675/jat.2025.00710), [도박중독 예측](https://koreascience.kr/article/CFKO202433161957876.pdf))
@@ -51,18 +51,27 @@ Interests: `Web`, `AX`, `Model Serving & Operation`<br/>
 - 2020.11 네트워크관리사 2급
 
 ## 📄 Papers
-- 한포진 vs 무좀 이미지 감별 + XAI shortcut 검증 (진행 중)
-- 딥러닝 기반 당뇨병 예측 (KCI 등재, 2025)
-  - 국민건강영양조사(KNHANES) 7,380명 데이터, 변수 구성 및 ML 알고리즘 파트 담당
-  - 적정기술학회지 Vol.11 No.3 (DOI 10.37675/jat.2025.00710)
+
+- **한포진 vs 무좀 이미지 감별 + XAI shortcut 검증** (진행 중)
+
+<details>
+<summary><a href="https://doi.org/10.37675/jat.2025.00710"><b>기계학습을 이용한 확장형 건강 데이터 기반의 개인화 당뇨병 예측 기법</b></a> · KCI 등재 (2025)</summary>
+
+- 국민건강영양조사(KNHANES) 7,380명 데이터, 변수 구성 및 ML 알고리즘 파트 담당
+- 적정기술학회지 Vol.11 No.3 (DOI 10.37675/jat.2025.00710)
+
+</details>
 
 ## 🎓 Activities
-- SW중심대학 창업동아리 팀장 (2025.09 ~ 2026.02)
-  - 웹 서비스 기획·개발 리딩 및 팀 프로젝트 총괄
-    
-- 2024.07 스마일게이트 퓨처랩 '2024 AI서비스 위클리톤' 수료
-- 진해 CERT 근무 (2021.04 ~ 2022.10)
-  - 방화벽 로그 관제, 일 N만 건 이벤트 중 실제 침해 건 선별·검증
+
+- [스마일게이트 퓨처랩 '2024 AI서비스 위클리톤'](https://newsroom.smilegate.com/en/lab/2024AIweeklyton) 수료 (2024.07)
+
+<details>
+<summary><b>진해 CERT 근무</b> (2021.04 ~ 2022.10)</summary>
+
+- 방화벽 로그 관제, 일 수만 건 이벤트 중 실제 침해 건 선별·검증
+
+</details>
 
 ## 🥇 Baekjoon Tier
 [![Solved.ac 프로필](http://mazassumnida.wtf/api/generate_badge?boj=creepereye)](https://solved.ac/creepereye)
