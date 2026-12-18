@@ -18,7 +18,7 @@ Interests: `Web`, `AX`, `Model Serving & Operation`<br/>
 
 - [삼육대학교 인공지능 연구실](https://www.syu.ac.kr/?p=74087) 연구원 (2024.06 ~ 2025.06) · 김종완 교수
   - 여러 연구실이 같이 쓰는 학과 GPU 서버의 학습 환경 구축·운영·장애 해결
-  - 보건학과·상담심리학과와 융합 연구: 선행연구 조사, 전처리, 변수 구성, 모델 학습, 지표 비교를 파이썬으로 직접 구현 ([당뇨병 예측](https://doi.org/10.37675/jat.2025.00710), [도박중독 예측](https://koreascience.kr/article/CFKO202433161957876.pdf))
+  - 보건학과·상담심리학과와 융합 연구 ([당뇨병 예측](https://doi.org/10.37675/jat.2025.00710), [도박중독 예측](https://koreascience.kr/article/CFKO202433161957876.pdf))
 
 ## 🏆 Awards
 - 2026.12 [서울관광 프롬프톤 (서울관광재단) 수상](https://www.seoulcity.co.kr/news/articleView.html?idxno=553204)
