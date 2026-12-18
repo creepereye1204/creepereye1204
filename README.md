@@ -4,21 +4,38 @@
 Interests: `Web`, `AX`, `Model Serving & Operation`<br/>
 
 ## 💼 Experience
-- [OrbitOS](https://github.com/codehubbers/OrbitOS) 오픈소스 Core Contributor (2026.12 ~ 현재)
-  - 웹 기반 데스크톱 OS (Next.js, React, MongoDB, Socket.IO) · [Live](https://orbitos.codehubbers.com)
-  - Notes 앱 파일 저장 버그 발견·수정 및 회귀 테스트 추가 ([#257](https://github.com/codehubbers/OrbitOS/issues/257), [PR #260](https://github.com/codehubbers/OrbitOS/pull/260))
-    
-- [보험사](https://www.imlifeins.co.kr) 채널계 백엔드 개발자 (2026.05 ~ 현재)
-  - [선심사 시스템](https://www.insweek.co.kr/news/articleView.html?idxno=72488) 가입 제안 모듈 개발
-  - 데이터 모델링, 청약 제안서 생성 API 담당
-  - 사내 AX 시스템 설계 및 개발
-    
-- [SW중심대학 창업동아리](https://www.syu.ac.kr/swuniv/?p=8637) 베드락 회장 (2025.09 ~ 2026.02)
-  - 웹 서비스 기획·개발 리딩 및 팀 프로젝트 총괄
 
-- [삼육대학교 인공지능 연구실](https://www.syu.ac.kr/?p=74087) 연구원 (2024.06 ~ 2025.06) · 김종완 교수
-  - 여러 연구실이 같이 쓰는 학과 GPU 서버의 학습 환경 구축·운영·장애 해결
-  - 보건학과·상담심리학과와 융합 연구 ([당뇨병 예측](https://doi.org/10.37675/jat.2025.00710), [도박중독 예측](https://koreascience.kr/article/CFKO202433161957876.pdf))
+<details>
+<summary><a href="https://github.com/codehubbers/OrbitOS"><b>OrbitOS</b></a> · 오픈소스 Core Contributor (2026.12 ~ 현재)</summary>
+
+- 웹 기반 데스크톱 OS (Next.js, React, MongoDB, Socket.IO) · [Live](https://orbitos.codehubbers.com)
+- Notes 앱 파일 저장 버그 발견·수정 및 회귀 테스트 추가 ([#257](https://github.com/codehubbers/OrbitOS/issues/257), [PR #260](https://github.com/codehubbers/OrbitOS/pull/260))
+
+</details>
+
+<details>
+<summary><b><a href="https://www.insweek.co.kr/news/articleView.html?idxno=72488"> 보험사 채널계 <a/> 백엔드 개발자</b> (2026.05 ~ 현재)</summary>
+
+- 가입 제안 모듈 개발
+- 데이터 모델링, 청약 제안서 생성 API 담당
+- 사내 AX 시스템 설계 및 개발
+
+</details>
+
+<details>
+<summary><a href="https://www.syu.ac.kr/swuniv/?p=8637"><b>SW중심대학 창업동아리</b></a> 베드락 회장 (2025.09 ~ 2026.02)</summary>
+
+- 웹 서비스 기획·개발 리딩 및 팀 프로젝트 총괄
+
+</details>
+
+<details>
+<summary><a href="https://www.syu.ac.kr/?p=74087"><b>삼육대학교 인공지능 연구실</b></a> 연구원 · 김종완 교수 (2024.06 ~ 2025.06)</summary>
+
+- 여러 연구실이 같이 쓰는 학과 GPU 서버의 학습 환경 구축·운영·장애 해결
+- 보건학과·상담심리학과와 융합 연구 ([당뇨병 예측](https://doi.org/10.37675/jat.2025.00710), [도박중독 예측](https://koreascience.kr/article/CFKO202433161957876.pdf))
+
+</details>
 
 ## 🏆 Awards
 - 2026.12 [서울관광 프롬프톤 (서울관광재단) 수상](https://www.seoulcity.co.kr/news/articleView.html?idxno=553204)
