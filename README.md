@@ -9,12 +9,14 @@ Interests: `Web`, `AX`, `Model Serving & Operation`<br/>
 <summary><a href="https://github.com/codehubbers/OrbitOS"><b>OrbitOS</b></a> · 오픈소스 Core Contributor (2026.12 ~ 현재)</summary>
 
 - 웹 기반 데스크톱 OS (Next.js, React, MongoDB, Socket.IO) · [Live](https://orbitos.codehubbers.com)
-- Notes 앱 파일 저장 버그 발견·수정 및 회귀 테스트 추가 ([#257](https://github.com/codehubbers/OrbitOS/issues/257), [PR #260](https://github.com/codehubbers/OrbitOS/pull/260))
+- Notes 앱 "다른 이름으로 로컬 저장" 버그 원인 분석 및 수정 ([#257](https://github.com/codehubbers/OrbitOS/issues/257), [PR #260](https://github.com/codehubbers/OrbitOS/pull/260), merged)
+  - React 상태 업데이트가 다음 렌더에 반영되는 탓에 이전 파일명을 읽는 stale closure 문제를 확인
+  - 수정 전 실패·수정 후 통과하는 Jest 회귀 테스트로 검증, 테스트 간 localStorage 오염 문제도 함께 해결
 
 </details>
 
 <details>
-<summary><b><a href="https://www.insweek.co.kr/news/articleView.html?idxno=72488"> 보험사 채널계 <a/> 백엔드 개발자</b> (2026.05 ~ 현재)</summary>
+<summary><b><a href="https://www.insweek.co.kr/news/articleView.html?idxno=72488"> 보험사 채널계</a> 백엔드 개발자</b> (2026.05 ~ 현재)</summary>
 
 - 가입 제안 모듈 개발
 - 데이터 모델링, 청약 제안서 생성 API 담당
