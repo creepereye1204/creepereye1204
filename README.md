@@ -6,21 +6,21 @@ Interests: `Web`, `AX`, `Model Serving & Operation`<br/>
 ## 💼 Experience
 
 <details>
+<summary><a href="https://github.com/uriyyo/fastapi-pagination"><b>fastapi-pagination</b></a> · 오픈소스 기여 (2026.12)</summary>
+
+- Cassandra 커서 페이지네이션에 이전 페이지 이동(`previous_page`) 추가 ([#582](https://github.com/uriyyo/fastapi-pagination/issues/582), [PR #2179](https://github.com/uriyyo/fastapi-pagination/pull/2179), merged, [0.17.1](https://github.com/uriyyo/fastapi-pagination/releases/tag/0.17.1)에 포함)
+  - 앞으로만 이동하는 드라이버의 paging state 한계를, 방문한 페이지 상태를 커서에 기록하는 방식으로 해결
+  - 앞뒤 이동과 잘못된 커서 처리를 테스트로 검증
+
+</details>
+
+<details>
 <summary><a href="https://github.com/codehubbers/OrbitOS"><b>OrbitOS</b></a> · 오픈소스 Core Contributor (2026.12 ~ 현재)</summary>
 
 - 웹 기반 데스크톱 OS (Next.js, React, MongoDB, Socket.IO) · [Live](https://orbitos.codehubbers.com)
 - Notes 앱 "다른 이름으로 로컬 저장" 버그 원인 분석 및 수정 ([#257](https://github.com/codehubbers/OrbitOS/issues/257), [PR #260](https://github.com/codehubbers/OrbitOS/pull/260), merged)
   - React 상태 업데이트가 다음 렌더에 반영되는 탓에 이전 파일명을 읽는 stale closure 문제를 확인
   - 수정 전 실패·수정 후 통과하는 Jest 회귀 테스트로 검증, 테스트 간 localStorage 오염 문제도 함께 해결
-
-</details>
-
-<details>
-<summary><a href="https://github.com/uriyyo/fastapi-pagination"><b>fastapi-pagination</b></a> · 오픈소스 기여 (2026.12)</summary>
-
-- Cassandra 커서 페이지네이션에 이전 페이지 이동(`previous_page`) 추가 ([#582](https://github.com/uriyyo/fastapi-pagination/issues/582), [PR #2179](https://github.com/uriyyo/fastapi-pagination/pull/2179), merged, [0.17.1](https://github.com/uriyyo/fastapi-pagination/releases/tag/0.17.1)에 포함)
-  - 앞으로만 이동하는 드라이버의 paging state 한계를, 방문한 페이지 상태를 커서에 기록하는 방식으로 해결
-  - 앞뒤 이동과 잘못된 커서 처리를 테스트로 검증
 
 </details>
 
