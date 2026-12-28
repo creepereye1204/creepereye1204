@@ -16,6 +16,15 @@ Interests: `Web`, `AX`, `Model Serving & Operation`<br/>
 </details>
 
 <details>
+<summary><a href="https://github.com/uriyyo/fastapi-pagination"><b>fastapi-pagination</b></a> · 오픈소스 기여 (2026.12)</summary>
+
+- Cassandra 커서 페이지네이션에 이전 페이지 이동(`previous_page`) 추가 ([#582](https://github.com/uriyyo/fastapi-pagination/issues/582), [PR #2179](https://github.com/uriyyo/fastapi-pagination/pull/2179), merged, [0.17.1](https://github.com/uriyyo/fastapi-pagination/releases/tag/0.17.1)에 포함)
+  - 앞으로만 이동하는 드라이버의 paging state 한계를, 방문한 페이지 상태를 커서에 기록하는 방식으로 해결
+  - 앞뒤 이동과 잘못된 커서 처리를 테스트로 검증
+
+</details>
+
+<details>
 <summary><b><a href="https://www.insweek.co.kr/news/articleView.html?idxno=72488"> 보험사 채널계</a> 백엔드 개발자</b> (2026.05 ~ 현재)</summary>
 
 - 가입 제안 모듈 개발

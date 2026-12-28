@@ -1,102 +1,343 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-    <meta charset="UTF-8">
-    <title>이력서</title>
-    <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { font-family: 'Pretendard', -apple-system, sans-serif; line-height: 1.6; color: #1f2937; background: #fff; padding: 40px; }
-        .container { max-width: 750px; margin: 0 auto; }
-        
-        header { border-bottom: 2px solid #111; padding-bottom: 15px; margin-bottom: 30px; }
-        h1 { font-size: 26px; color: #000; margin-bottom: 8px; }
-        .info { font-size: 13px; color: #666; font-weight: 500; }
-        .info a { color: #1a56db; text-decoration: none; }
-        
-        .intro-box { background: #f9fafb; padding: 15px; border-left: 4px solid #111; margin-bottom: 35px; font-size: 14.5px; font-weight: 500; }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>최지웅 · 백엔드 개발자</title>
+<meta name="description" content="보험사 채널계 백엔드 개발자 최지웅의 경력, 프로젝트, 수상, 논문">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..500&family=Noto+Sans+KR:wght@400..500&family=Noto+Serif+KR:wght@400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;1,8..60,400&display=swap">
+<style>
+:root {
+  --ink: #17191c; --paper: #fff; --mist: #f2f2f3; --fog: #fafafb;
+  --slate: #777b86; --ash: #979799; --peach: #fbe1d1; --sienna: #5d2a1a;
+  --serif: 'Signifier', 'Source Serif 4', 'Noto Serif KR', ui-serif, Georgia, serif;
+  --sans: 'Sohne', 'Inter', 'Noto Sans KR', ui-sans-serif, system-ui, sans-serif;
+  --float: 0 0 0 1px rgba(4,23,43,.05), 0 20px 25px -5px rgba(0,0,0,.1), 0 8px 10px -6px rgba(0,0,0,.1);
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { font: 400 17px/1.5 var(--sans); color: var(--ink); background: var(--paper); word-break: keep-all; overflow-wrap: break-word; }
+a { color: inherit; text-decoration: none; }
+a:hover { text-decoration: underline; text-underline-offset: 4px; }
+a:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; border-radius: 4px; }
+ul { list-style: none; }
+.wrap { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+h1, h2 { font-family: var(--serif); font-weight: 400; line-height: 1.3; }
+h1 { font-size: clamp(42px, 7.5vw, 90px); letter-spacing: -.025em; line-height: 1.2; }
+h2 { font-size: clamp(34px, 4vw, 44px); letter-spacing: -.015em; margin-bottom: 40px; }
+h3 { font-size: 20px; font-weight: 500; line-height: 1.35; }
+.muted { color: var(--slate); }
+.small { font-size: 14px; }
+.num { font-variant-numeric: tabular-nums; }
 
-        section { margin-bottom: 35px; }
-        h2 { font-size: 16px; font-weight: 800; border-bottom: 1px solid #eee; padding-bottom: 5px; margin-bottom: 15px; color: #000; text-transform: uppercase; }
+nav { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 20px 0; font-size: 16px; }
+nav ul { display: flex; gap: 28px; }
 
-        .item { margin-bottom: 25px; }
-        .item-header { display: flex; justify-content: space-between; font-weight: bold; font-size: 15.5px; color: #000; margin-bottom: 4px; }
-        .item-date { font-size: 12.5px; color: #888; font-weight: normal; font-family: monospace; }
-        .stack { font-size: 13px; color: #2563eb; font-weight: 600; margin-bottom: 10px; }
+.pill { display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border: 1px solid var(--ink); border-radius: 9999px; font-size: 16px; white-space: nowrap; }
+.pill.fill { background: var(--ink); color: var(--paper); }
+.pill:hover { text-decoration: none; opacity: .85; }
 
-        ul { list-style: none; }
-        li { position: relative; padding-left: 15px; font-size: 14px; margin-bottom: 6px; color: #374151; }
-        li::before { content: "-"; position: absolute; left: 0; color: #333; }
-        
-        .stat { color: #e11d48; font-weight: 700; background: #fff1f2; padding: 0 2px; }
+.hero { padding: 80px 0 96px; text-align: center; }
+.hero > p { max-width: 560px; margin: 20px auto 32px; font-size: 20px; line-height: 1.5; color: var(--slate); }
+.actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.floats { display: grid; grid-template-columns: 1.15fr 1fr 1fr; gap: 24px; align-items: start; margin-top: 64px; text-align: left; }
+.float { background: var(--paper); border-radius: 20px; box-shadow: var(--float); padding: 20px; }
+.float:nth-child(2) { margin-top: 40px; }
+.float:nth-child(3) { margin-top: 12px; }
+.float strong { display: block; font-size: 20px; font-weight: 500; }
+.float svg { display: block; width: 100%; height: auto; margin-top: 16px; }
+.float path { fill: none; stroke: var(--sienna); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.rows li { display: flex; justify-content: space-between; gap: 16px; padding: 9px 0; border-top: 1px solid var(--mist); font-size: 15px; }
+.rows li:first-child { border-top: 0; }
+.rows span:last-child { color: var(--slate); white-space: nowrap; }
 
-        @media print {
-            body { padding: 0; }
-            .container { width: 100%; max-width: 100%; }
-            @page { size: A4; margin: 1.5cm; }
-        }
-    </style>
+section { padding: 80px 0; }
+.fog { background: var(--fog); }
+
+.entry { display: grid; grid-template-columns: 200px 1fr; gap: 8px 40px; padding: 28px 0; border-top: 1px solid #ececec; }
+.entry:last-child { padding-bottom: 0; }
+.entry time { color: var(--slate); font-size: 15px; line-height: 27px; }
+.entry li { margin-top: 8px; max-width: 68ch; }
+.inline { border-bottom: 1px solid #d5d6da; }
+.inline:hover { text-decoration: none; border-color: var(--ink); }
+
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.card { display: flex; flex-direction: column; background: var(--mist); border-radius: 24px; padding: 28px 24px 12px; }
+.card .tag { color: #6f7178; font-size: 14px; margin-bottom: 8px; }
+.card p { font-size: 16px; margin-top: 12px; }
+.card .stack { color: #6f7178; font-size: 14px; }
+.card .links { display: flex; gap: 20px; margin-top: auto; padding: 20px 0; font-size: 16px; }
+
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; }
+.list li { display: grid; grid-template-columns: 80px 1fr; gap: 16px; padding: 16px 0; border-top: 1px solid #ececec; }
+.list li > span:first-child { color: var(--slate); font-size: 15px; line-height: 25px; }
+
+.peach { background: var(--peach); color: var(--sienna); border-radius: 24px; padding: 40px; }
+.peach h3 { font-size: 26px; font-weight: 450; line-height: 1.35; letter-spacing: -.009em; max-width: 26em; margin: 8px 0 16px; }
+.peach p { font-size: 18px; font-weight: 430; max-width: 60ch; }
+.peach .small { font-size: 14px; font-weight: 400; }
+.peach a { display: inline-block; margin-top: 24px; font-size: 16px; }
+
+footer { padding: 80px 0; text-align: center; }
+footer h2 { margin-bottom: 24px; }
+
+@media (max-width: 960px) {
+  .floats, .cards { grid-template-columns: 1fr 1fr; }
+  .floats .float { margin-top: 0; }
+  .floats .float:first-child { grid-column: 1 / -1; }
+  .two { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  nav ul { display: none; }
+  .hero { padding: 48px 0 64px; }
+  section, footer { padding: 64px 0; }
+  .floats, .cards, .entry { grid-template-columns: 1fr; }
+  .peach { padding: 28px 24px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+@media screen and (prefers-reduced-motion: no-preference) {
+  .hero > h1, .hero > p, .hero > .actions, .float { animation: rise .9s cubic-bezier(.2,.7,.2,1) both; }
+  .hero > p { animation-delay: .15s; }
+  .hero > .actions { animation-delay: .3s; }
+  .float { animation: rise .9s cubic-bezier(.2,.7,.2,1) .45s both, bob 6s ease-in-out 1.5s infinite; }
+  .float:nth-child(2) { animation-delay: .6s, 2.3s; }
+  .float:nth-child(3) { animation-delay: .75s, 3.1s; }
+  .float path { stroke-dasharray: 1 1.2; animation: draw 8s cubic-bezier(.45,0,.3,1) 1.2s infinite backwards; }
+  .js .reveal { opacity: 0; transform: translateY(28px); transition: opacity .7s, transform .7s cubic-bezier(.2,.7,.2,1); }
+  .js .reveal.in { opacity: 1; transform: none; }
+  .card { transition: background .3s; }
+  .card:hover { background: #ebebed; }
+}
+@keyframes rise { from { opacity: 0; transform: translateY(28px); } }
+@keyframes bob { 50% { transform: translateY(-10px); } }
+@keyframes draw { 0% { stroke-dashoffset: 1.1; opacity: var(--o, 1); } 30%, 92% { stroke-dashoffset: 0; opacity: var(--o, 1); } 100% { stroke-dashoffset: 0; opacity: 0; } }
+@media print {
+  nav, .actions { display: none; }
+  section, .hero, footer { padding: 20px 0; }
+  .card, .entry, .float, .peach, .list li { break-inside: avoid; }
+}
+</style>
+<script>if ("IntersectionObserver" in window) document.documentElement.classList.add("js");</script>
 </head>
 <body>
-<div class="container">
-    <header>
-        <h1>최지웅</h1>
-        <div class="info">
-            iostream1204@gmail.com | 010-4943-6592 | <a href="https://github.com" target="_blank">GitHub</a>
-        </div>
-    </header>
+<div class="wrap">
+  <nav aria-label="주요 메뉴">
+    <a href="#top">최지웅</a>
+    <ul>
+      <li><a href="#experience">경력</a></li>
+      <li><a href="#projects">프로젝트</a></li>
+      <li><a href="#awards">수상·자격</a></li>
+      <li><a href="#research">연구</a></li>
+    </ul>
+    <a class="pill fill" href="https://github.com/creepereye1204">GitHub</a>
+  </nav>
 
-    <div class="intro-box">
-        CERT 보안 관제 현장에서 다져진 방어적 설계 습관을 바탕으로 결함 없는 백엔드 시스템을 구축합니다. <br>
-        AI 도구를 활용한 코드 검증 및 자동화로 개발 생산성을 극대화하며, 수치 기반의 트러블슈팅을 지향합니다.
+  <header class="hero" id="top">
+    <h1>보험사 <em lang="en">Backend</em><br>개발자 최지웅</h1>
+    <p>보험사 채널계에서 가입 제안 모듈과 사내 AX 시스템을 만듭니다. 웹, AX, 모델 서빙과 운영에 관심이 있습니다.</p>
+    <div class="actions">
+      <a class="pill fill" href="#projects">프로젝트 보기</a>
+      <a class="pill" href="mailto:iostream1204@gmail.com">이메일 보내기</a>
     </div>
-
-    <section>
-        <h2>Technical Skills</h2>
-        <li style="list-style:none; padding-left:0; font-size:14px;">
-            <b>Backend:</b> Java 17, Spring Boot, JPA, FastAPI | <b>Infra:</b> Redis, PostgreSQL, Docker, k6, GitHub Actions
-        </li>
-    </section>
-
-    <section>
-        <h2>Projects</h2>
-        <div class="item">
-            <div class="item-header">커머스 플랫폼: 대용량 트래픽 최적화 <span class="item-date">2025.11 ~ 2026.03</span></div>
-            <p class="stack">Java, Spring Boot, JPA, Redis, CQRS, k6</p>
-            <ul>
-                <li><b>생산성 최적화:</b> AI를 활용한 코드 보안 취약점 검증 및 테스트 코드 자동 생성으로 개발 공수 약 30% 절감</li>
-                <li>CQRS 패턴 도입으로 조회 모델을 분리하여 응답 속도 <span class="stat">19.4% 개선</span> (154ms → <span class="stat">124ms</span>)</li>
-                <li>Redis 분산 세션 관리 및 Redisson 분산 락 적용으로 고부하 상황 내 Race Condition 해결 (에러율 <span class="stat">0%</span>)</li>
-                <li>k6 부하 테스트 시나리오 설계로 최대 처리량 <span class="stat">6,852 RPS</span> 확보 및 병목 지점 개선</li>
-            </ul>
-        </div>
-
-        <div class="item">
-            <div class="item-header">일정 시각화 서비스: 인프라 표준화 (팀장) <span class="item-date">2025.09 ~ 2026.01</span></div>
-            <p class="stack">FastAPI, MongoDB, Docker, GitHub Actions</p>
-            <ul>
-                <li><b>자동화 구축:</b> AI 기반 배포 스크립트 작성 및 CI/CD 파이프라인 최적화로 배포 안정성 확보</li>
-                <li>Docker 컨테이너화로 팀 내 개발 환경 불일치 완전 해소 (환경 셋업 시간 3시간 → <span class="stat">10분</span>)</li>
-                <li>Git reflog 기반 복구 프로세스 수행으로 장애 사고로 소실된 코드 약 1,200라인 전원 복구</li>
-            </ul>
-        </div>
-    </section>
-
-    <section>
-        <h2>Experience & Education</h2>
-        <div class="item">
-            <div class="item-header">진해 CERT (침해사고대응팀) <span class="item-date">2021.02 ~ 2022.10</span></div>
-            <ul>
-                <li>네트워크 트래픽 관제 및 보안 정책(NAC) 운영으로 서비스 가용성 <span class="stat">99.9%</span> 유지</li>
-                <li>대규모 보안 로그 분석을 통한 이상 징후 탐지 및 인프라 보안 강화</li>
-            </ul>
-        </div>
-        <div class="item">
-            <div class="item-header">삼육대학교 인공지능융합학과 <span class="item-date">2024.02 ~ 2026.02</span></div>
-            <ul>
-                <li>졸업 학점 4.02 / 4.5 | 한국정보처리학회 학술대회 은상 수상 | 정보처리기사 보유</li>
-            </ul>
-        </div>
-    </section>
+    <div class="floats">
+      <div class="float">
+        <ul class="rows num">
+          <li><span>서울관광 프롬프톤 입상</span><span>2026.12</span></li>
+          <li><span>국방부 공모전 동원참모부장상</span><span>2026.11</span></li>
+          <li><span>ADsP</span><span>2026.11</span></li>
+          <li><span>정보처리기사</span><span>2025.09</span></li>
+          <li><span>KIPS 학술대회 은상</span><span>2024.11</span></li>
+        </ul>
+      </div>
+      <div class="float">
+        <span class="small muted">GitHub 기여</span>
+        <strong class="num">1,339</strong>
+        <span class="small muted">2026.12.28 기준 최근 1년</span>
+        <svg viewBox="0 0 300 90" role="img" aria-label="최근 1년 주간 GitHub 기여 추이"><path pathLength="1" d="M3.0 52.6C5.9 52.6 5.9 49.8 8.8 49.8C11.6 49.8 11.6 71.3 14.5 71.3C17.4 71.3 17.4 70.7 20.3 70.7C23.2 70.7 23.2 77.5 26.1 77.5C28.9 77.5 28.9 82.0 31.8 82.0C34.7 82.0 34.7 82.0 37.6 82.0C40.5 82.0 40.5 77.5 43.4 77.5C46.2 77.5 46.2 69.0 49.1 69.0C52.0 69.0 52.0 82.0 54.9 82.0C57.8 82.0 57.8 71.9 60.6 71.9C63.5 71.9 63.5 62.2 66.4 62.2C69.3 62.2 69.3 75.8 72.2 75.8C75.1 75.8 75.1 80.3 77.9 80.3C80.8 80.3 80.8 79.8 83.7 79.8C86.6 79.8 86.6 83.2 89.5 83.2C92.4 83.2 92.4 80.9 95.2 80.9C98.1 80.9 98.1 84.9 101.0 84.9C103.9 84.9 103.9 84.3 106.8 84.3C109.6 84.3 109.6 81.5 112.5 81.5C115.4 81.5 115.4 84.3 118.3 84.3C121.2 84.3 121.2 83.7 124.1 83.7C126.9 83.7 126.9 84.9 129.8 84.9C132.7 84.9 132.7 79.8 135.6 79.8C138.5 79.8 138.5 75.3 141.4 75.3C144.2 75.3 144.2 84.9 147.1 84.9C150.0 84.9 150.0 86.0 152.9 86.0C155.8 86.0 155.8 78.6 158.6 78.6C161.5 78.6 161.5 86.0 164.4 86.0C167.3 86.0 167.3 84.9 170.2 84.9C173.1 84.9 173.1 86.0 175.9 86.0C178.8 86.0 178.8 49.8 181.7 49.8C184.6 49.8 184.6 72.4 187.5 72.4C190.4 72.4 190.4 77.0 193.2 77.0C196.1 77.0 196.1 74.7 199.0 74.7C201.9 74.7 201.9 60.0 204.8 60.0C207.6 60.0 207.6 75.8 210.5 75.8C213.4 75.8 213.4 60.0 216.3 60.0C219.2 60.0 219.2 83.7 222.1 83.7C224.9 83.7 224.9 82.0 227.8 82.0C230.7 82.0 230.7 86.0 233.6 86.0C236.5 86.0 236.5 64.5 239.4 64.5C242.2 64.5 242.2 73.6 245.1 73.6C248.0 73.6 248.0 72.4 250.9 72.4C253.8 72.4 253.8 27.2 256.6 27.2C259.5 27.2 259.5 41.3 262.4 41.3C265.3 41.3 265.3 65.1 268.2 65.1C271.1 65.1 271.1 36.8 273.9 36.8C276.8 36.8 276.8 53.8 279.7 53.8C282.6 53.8 282.6 4.0 285.5 4.0C288.4 4.0 288.4 69.0 291.2 69.0C294.1 69.0 294.1 72.4 297.0 72.4"/></svg>
+      </div>
+      <div class="float">
+        <span class="small muted">한국어 OCR 글자 오류율</span>
+        <strong class="num">1.14%</strong>
+        <span class="small muted">원본 모델 2.24%, 띄어쓰기 제외</span>
+        <svg viewBox="0 0 300 60" role="img" aria-label="원본 모델 2.24%, 개선 모델 1.14%"><path pathLength="1" style="stroke-width:10;--o:.25;opacity:.25" d="M6 14H294"/><path pathLength="1" style="stroke-width:10" d="M6 42H152.6"/></svg>
+      </div>
+    </div>
+  </header>
 </div>
+
+<section class="fog" id="experience">
+  <div class="wrap">
+    <h2>경력</h2>
+    <div class="entry">
+      <time>2026.12 ~ 현재</time>
+      <div>
+        <h3><a href="https://github.com/codehubbers/OrbitOS">OrbitOS 오픈소스 Core Contributor →</a></h3>
+        <ul>
+          <li>Next.js, React, MongoDB, Socket.IO로 만든 웹 기반 데스크톱 OS</li>
+          <li>Notes 앱 "다른 이름으로 로컬 저장" 버그의 원인인 stale closure를 찾아 수정 (<a class="inline" href="https://github.com/codehubbers/OrbitOS/pull/260">PR #260</a>, merged)</li>
+          <li>수정 전 실패, 수정 후 통과하는 Jest 회귀 테스트로 검증하고 테스트 간 localStorage 오염도 해결</li>
+        </ul>
+      </div>
+    </div>
+    <div class="entry">
+      <time>2026.12</time>
+      <div>
+        <h3><a href="https://github.com/uriyyo/fastapi-pagination">fastapi-pagination 오픈소스 기여 →</a></h3>
+        <ul>
+          <li>FastAPI 페이지네이션 라이브러리의 Cassandra 커서에 이전 페이지 이동(<code>previous_page</code>) 추가 (<a class="inline" href="https://github.com/uriyyo/fastapi-pagination/pull/2179">PR #2179</a>, merged, 0.17.1에 포함)</li>
+          <li>앞으로만 이동하는 드라이버의 한계를, 방문한 페이지 상태를 커서에 기록하는 방식으로 해결하고 테스트 작성</li>
+        </ul>
+      </div>
+    </div>
+    <div class="entry">
+      <time>2026.05 ~ 현재</time>
+      <div>
+        <h3><a href="https://www.insweek.co.kr/news/articleView.html?idxno=72488">보험사 채널계 백엔드 개발자 →</a></h3>
+        <ul>
+          <li>가입 제안 모듈 개발</li>
+          <li>데이터 모델링, 청약 제안서 생성 API 담당</li>
+          <li>사내 AX 시스템 설계 및 개발</li>
+        </ul>
+      </div>
+    </div>
+    <div class="entry">
+      <time>2025.09 ~ 2026.02</time>
+      <div>
+        <h3><a href="https://www.syu.ac.kr/swuniv/?p=8637">SW중심대학 창업동아리 베드락 회장 →</a></h3>
+        <ul><li>웹 서비스 기획·개발 리딩 및 팀 프로젝트 총괄</li></ul>
+      </div>
+    </div>
+    <div class="entry">
+      <time>2024.06 ~ 2025.06</time>
+      <div>
+        <h3><a href="https://www.syu.ac.kr/?p=74087">인공지능 연구실 연구원 →</a></h3>
+        <ul>
+          <li>여러 연구실이 함께 쓰는 학과 GPU 서버의 학습 환경 구축·운영·장애 해결</li>
+          <li>보건학과, 상담심리학과와 당뇨병·<a class="inline" href="https://koreascience.kr/article/CFKO202433161957876.pdf">도박중독 예측</a> 융합 연구</li>
+        </ul>
+      </div>
+    </div>
+    <div class="entry">
+      <time>2021.04 ~ 2022.10</time>
+      <div>
+        <h3>진해 CERT (침해사고대응팀)</h3>
+        <ul><li>방화벽 로그 관제, 일 수만 건 이벤트 중 실제 침해 건 선별·검증</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <h2>프로젝트</h2>
+    <div class="cards">
+      <article class="card">
+        <span class="tag">보험 AX</span>
+        <h3>ax-insurance</h3>
+        <p>가입설계부터 청구까지의 보험 업무 시스템과, 약관을 근거로 심사 의견을 내는 AI 에이전트. AI가 멈추면 수동 심사로 전환합니다.</p>
+        <p class="stack">Spring Boot, FastAPI, pgvector</p>
+        <div class="links"><a href="https://github.com/creepereye1204/ax-insurance">코드 →</a></div>
+      </article>
+      <article class="card">
+        <span class="tag">모델 서빙</span>
+        <h3>radtrust</h3>
+        <p>흉부 X-ray 병변 분류와 판단 근거를 함께 돌려주는 추론 서비스. RSNA 테스트 AUROC 0.8811. 연구용입니다.</p>
+        <p class="stack">PyTorch, ONNX Runtime, React</p>
+        <div class="links"><a href="https://github.com/creepereye1204/radtrust">코드 →</a></div>
+      </article>
+      <article class="card">
+        <span class="tag">온디바이스 AI</span>
+        <h3>korean-ocr-cpu</h3>
+        <p>브라우저에서 CPU로 실행하는 한국어 인쇄 문서 OCR. 이미지를 서버로 보내지 않습니다.</p>
+        <p class="stack">JavaScript, WebAssembly, INT8</p>
+        <div class="links"><a href="https://creepereye1204.github.io/korean-ocr-cpu/">실행 →</a><a href="https://github.com/creepereye1204/korean-ocr-cpu">코드 →</a></div>
+      </article>
+      <article class="card">
+        <span class="tag">커머스</span>
+        <h3>대용량 트래픽 최적화</h3>
+        <p>CQRS로 조회 응답을 154ms에서 124ms로 줄이고, Redisson 분산 락으로 경쟁 상태를 해결. 최대 6,852 RPS.</p>
+        <p class="stack">Java, Spring Boot, Redis, k6 · 2025.11 ~ 2026.03</p>
+      </article>
+      <article class="card">
+        <span class="tag">게임</span>
+        <h3>hordegrid</h3>
+        <p>서버 없이 브라우저끼리 연결하는 2~4인 협동 좀비 서바이벌. 결정론 시뮬레이션과 롤백 넷코드를 씁니다.</p>
+        <p class="stack">Rust, WASM, WebRTC</p>
+        <div class="links"><a href="https://creepereye1204.github.io/hordegrid/">실행 →</a><a href="https://github.com/creepereye1204/hordegrid">코드 →</a></div>
+      </article>
+      <article class="card">
+        <span class="tag">공공 서비스</span>
+        <h3>farecheck</h3>
+        <p>택시 영수증으로 서울 중형택시 정상 요금 상한을 계산해 바가지 여부를 판정하고 한국어 신고서를 만듭니다.</p>
+        <p class="stack">Python, FastAPI</p>
+        <div class="links"><a href="https://github.com/creepereye1204/farecheck">코드 →</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="fog" id="awards">
+  <div class="wrap two">
+    <div>
+      <h2>수상</h2>
+      <ul class="list num">
+        <li><span>2026.12</span><span><a href="https://www.seoulcity.co.kr/news/articleView.html?idxno=553204">서울관광 프롬프톤 입상 →</a><br><span class="small muted">서울관광재단</span></span></li>
+        <li><span>2026.11</span><span>예비전력분야 혁신 아이디어 공모전 동원참모부장상<br><span class="small muted">국방부</span></span></li>
+        <li><span>2025.12</span><span>일정 시각화 SW 저작권 등록<br><span class="small muted">한국저작권위원회</span></span></li>
+        <li><span>2025.07</span><span>TOPCIT 성적 우수 장학금<br><span class="small muted">SW중심대학</span></span></li>
+        <li><span>2024.11</span><span><a href="https://kips.or.kr/societyAwards">동계 학술대회 은상 →</a><br><span class="small muted">KIPS 한국정보처리학회</span></span></li>
+      </ul>
+    </div>
+    <div>
+      <h2>자격·교육</h2>
+      <ul class="list num">
+        <li><span>2026.11</span><span>ADsP</span></li>
+        <li><span>2025.10</span><span>TOPCIT 634점</span></li>
+        <li><span>2025.09</span><span>정보처리기사</span></li>
+        <li><span>2020.11</span><span>네트워크관리사 2급</span></li>
+        <li><span>2026.02</span><span>삼육대학교 인공지능융합학과<br><span class="small muted">2024.02 ~ 2026.02, 학점 4.02 / 4.5</span></span></li>
+        <li><span>2024.07</span><span><a href="https://newsroom.smilegate.com/en/lab/2024AIweeklyton">스마일게이트 퓨처랩 AI서비스 위클리톤 수료 →</a></span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="research">
+  <div class="wrap">
+    <h2>연구</h2>
+    <div class="peach">
+      <span class="small">적정기술학회지 Vol.11 No.3, KCI 등재 (2025)</span>
+      <h3>기계학습을 이용한 확장형 건강 데이터 기반의 개인화 당뇨병 예측 기법</h3>
+      <p>국민건강영양조사(KNHANES) 7,380명 데이터로 연구했고, 변수 구성과 ML 알고리즘 파트를 맡았습니다.</p>
+      <a href="https://doi.org/10.37675/jat.2025.00710">논문 보기 →</a>
+    </div>
+    <p style="margin-top:24px"><span class="muted">진행 중</span>&ensp;한포진 vs 무좀 이미지 감별 + XAI shortcut 검증</p>
+  </div>
+</section>
+
+<footer class="fog">
+  <div class="wrap">
+    <h2>연락처</h2>
+    <div class="actions">
+      <a class="pill fill" href="mailto:iostream1204@gmail.com">iostream1204@gmail.com</a>
+      <a class="pill" href="https://github.com/creepereye1204">GitHub</a>
+    </div>
+  </div>
+</footer>
+<script>
+if (document.documentElement.classList.contains("js")) {
+  const seen = new IntersectionObserver(entries => {
+    for (const e of entries) if (e.isIntersecting) { e.target.classList.add("in"); seen.unobserve(e.target); }
+  }, { rootMargin: "0px 0px -8% 0px" });
+  for (const el of document.querySelectorAll("section h2, .entry, .card, .list li, .peach")) {
+    // Neighbours in a row arrive one after another.
+    if (el.matches(".card")) el.style.transitionDelay = ([...el.parentNode.children].indexOf(el) % 3) * 90 + "ms";
+    el.classList.add("reveal");
+    seen.observe(el);
+  }
+}
+</script>
 </body>
 </html>
