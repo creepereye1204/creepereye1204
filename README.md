@@ -15,11 +15,12 @@ Interests: `Web`, `AX`, `Model Serving & Operation`<br/>
 </details>
 
 <details>
-<summary><a href="https://github.com/vllm-project/vllm"><b>vLLM</b></a> · 오픈소스 기여, 코드 리뷰 (2026.12)</summary>
+<summary><a href="https://github.com/vllm-project/vllm"><b>vLLM</b></a> · 오픈소스 기여, 공동 저자 (2026.12)</summary>
 
 - 스트리밍 세션의 prefill 통계 수정 PR을 리뷰하며 선점(preemption) 시 누락되는 경우를 발견 ([#78840](https://github.com/vllm-project/vllm/issues/78840), [PR #78884](https://github.com/vllm-project/vllm/pull/78884))
   - 선점으로 KV가 해제된 세션은 다음 턴에 캐시 블록을 다시 찾는데, 세션 업데이트 시점에 기록한 통계는 이를 반영하지 못함을 확인
   - `allocate_slots()` 성공 후 턴마다 한 번 기록하는 방식을 제안해 그대로 반영되었고, 해당 시나리오가 회귀 테스트로 추가됨
+  - 수정 커밋에 공동 저자(Co-authored-by)로 등재
 
 </details>
 
